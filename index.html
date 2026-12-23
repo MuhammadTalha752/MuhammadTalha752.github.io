@@ -331,14 +331,14 @@ footer a:hover{color:var(--ink)}
 </div>
 <p class="cap">The retrieval flow behind my LangChain customer-support agent.</p>
 </div></header>
-<div class="marq" aria-hidden="true"><div class="track"><span>PyTorch</span><span>LangChain</span><span>Qdrant</span><span>BM25</span><span>YOLO</span><span>OpenCV</span><span>EasyOCR</span><span>Groq</span><span>Llama 3.1</span><span>SQLite</span><span>Python</span><span>Java</span><span>React Native</span><span>PyTorch</span><span>LangChain</span><span>Qdrant</span><span>BM25</span><span>YOLO</span><span>OpenCV</span><span>EasyOCR</span><span>Groq</span><span>Llama 3.1</span><span>SQLite</span><span>Python</span><span>Java</span><span>React Native</span></div></div>
+<div class="marq" aria-hidden="true"><div class="track"><span>PyTorch</span><span>LangChain</span><span>Qdrant</span><span>BM25</span><span>YOLO</span><span>OpenCV</span><span>EasyOCR</span><span>Groq</span><span>Llama 3.1</span><span>SQLite</span><span>Python</span><span>Java</span><span>React Native</span><span>Whisper</span><span>FastAPI</span><span>Piper TTS</span><span>PyTorch</span><span>LangChain</span><span>Qdrant</span><span>BM25</span><span>YOLO</span><span>OpenCV</span><span>EasyOCR</span><span>Groq</span><span>Llama 3.1</span><span>SQLite</span><span>Python</span><span>Java</span><span>React Native</span></div></div>
 
 <section id="about"><div class="wrap">
 <h2>About me</h2>
 <p class="sub">Computer Science graduate (KICSIT, IST Sub-Campus) working on applied AI.</p>
 <div class="bento">
 <div class="tile big"><small>Who I am</small><p>I am an AI/ML engineer early in my career, focused on making language and vision models useful in real products. At APPINSNAP I build retrieval-based support agents and an ID-document extraction pipeline, and I implemented a Transformer from scratch to understand how these models work underneath.</p><p>I care about evaluation as much as building: testing against bad inputs, comparing models side by side, and measuring what actually works. Earlier, I built mobile apps with React Native and Android, which shapes how I think about shipping AI inside real user experiences.</p></div>
-<div class="tile fact"><small>Projects</small><b data-n="6">0</b><span>AI and ML projects</span></div>
+<div class="tile fact"><small>Projects</small><b data-n="7">0</b><span>AI and ML projects</span></div>
 <div class="tile fact"><small>Internships</small><b data-n="2">0</b><span>AI/ML and React Native</span></div>
 <div class="tile fact"><small>Languages</small><b data-n="3">0</b><span>English, Urdu, Punjabi</span></div>
 <div class="tile loc"><small>Based in</small>Kahuta, Rawalpindi, Pakistan</div>
@@ -356,6 +356,7 @@ footer a:hover{color:var(--ink)}
 <button class="pt" role="tab"><span>04</span><b>Transformer from scratch</b><small>PyTorch</small></button>
 <button class="pt" role="tab"><span>05</span><b>Urdu and English TTS research</b><small>Chatterbox, Indic Parler-TTS</small></button>
 <button class="pt" role="tab"><span>06</span><b>KidneyCare CKD detection</b><small>Java, Android, ML</small></button>
+<button class="pt" role="tab"><span>07</span><b>Awaaz AI voice assistant</b><small>React Native, Whisper, RAG</small></button>
 </div>
 <div class="pv">
 
@@ -388,6 +389,12 @@ footer a:hover{color:var(--ink)}
 </div></div></div><div class="info"><h3>Urdu and English text-to-speech research</h3><p>Compared open-source TTS models on a 10-message test set for natural Urdu and English, Pakistani names, finance and app terms, speed and local GPU needs.</p><div class="tags"><span>Chatterbox</span><span>Indic Parler-TTS</span><span>Evaluation</span></div><p class="note">Illustration of the criteria compared, not actual results.</p></div></div>
 
 <div class="pp" style="--c1:#a32a3b;--c2:#d1566b"><div class="demo"><div class="ph2"><b>KidneyCare</b><div class="fb a" style="--t:.3s"></div><div class="fb a" style="--t:.7s"></div><div class="fb a" style="--t:1.1s"></div><div class="an a" style="--t:1.6s">Analyze</div><div class="res a" style="--t:2.4s">Prediction ready<svg viewBox="0 0 120 30" width="100%"><path d="M0 15h30l6-12 8 24 6-12h70" fill="none" stroke="#d1566b" stroke-width="2.5" stroke-dasharray="200" stroke-dashoffset="200" style="animation:dash 2s linear infinite"/></svg></div></div></div><div class="info"><h3>KidneyCare: CKD detection (final year project)</h3><p>An Android app connected to a machine learning model that predicts Chronic Kidney Disease from patient data, with preprocessing and a mobile interface for real-time health insights.</p><div class="tags"><span>Java</span><span>Android</span><span>Machine learning</span></div><p class="note">Simplified app illustration, no real patient data.</p></div></div>
+
+<div class="pp" style="--c1:#176b82;--c2:#4b55b5"><div class="demo"><div class="win"><header><u></u><u></u><u></u><em>voice-to-answer pipeline</em></header><div class="wb">
+<div class="bub u a" style="--t:.2s">What are the main points in my document?</div>
+<div class="rt a" style="--t:1s"><div class="rc"><h4>Speech-to-text</h4><div>Whisper transcription</div><div>Urdu / English</div></div><div class="rc"><h4>RAG retrieval</h4><div>Relevant chunks</div><div>Top-k context</div></div><div class="rc f a" style="--t:2s"><h4>Answer generation</h4><div>Groq LLM response</div><div>Piper speech output</div></div></div>
+<div class="bub b a" style="--t:3s">Here are the key points I found in your document.</div>
+</div></div></div><div class="info"><h3>Awaaz AI: multilingual voice assistant</h3><p>A mobile voice assistant built with React Native and a FastAPI backend. It combines Whisper-based speech recognition, document retrieval with RAG, Groq-powered answer generation, and Piper text-to-speech to support natural Urdu and English interactions.</p><a class="code" href="https://github.com/MuhammadTalha752/Awaaz-AI">View code</a><div class="tags"><span>React Native</span><span>TypeScript</span><span>FastAPI</span><span>Whisper</span><span>RAG</span><span>Groq</span><span>Piper TTS</span></div><p class="note">Simplified illustration of the application workflow.</p></div></div>
 
 </div></div></div></section>
 
